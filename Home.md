@@ -14,7 +14,7 @@ This method is a bit more complicated. To easily get to the blocks folder, open 
 
 ## Custom Textures
 
-To add custom textures, go to the config folder (can be accessed by clicking "Config Folder" in the maker selector screen) then navigate to the custom_blocks folder. This folder acts as a built-in resource pack. To get to where your texture is supposed to be, go to assets/[texture namespace]/textures/block. Place your custom texture there. The texture has to be in .png format and must be square, or else you will get the missing texture instead.
+To add custom textures, go to the config folder (can be accessed by clicking "Config Folder" in the maker selector screen) then navigate to the custom_blocks_resources folder. This folder acts as a built-in resource pack. To get to where your texture is supposed to be, go to assets/[texture namespace]/textures/block. Place your custom texture there. The texture has to be in .png format and must be square, or else you will get the missing texture instead.
 
 # Items
 
@@ -30,4 +30,4 @@ This method is a bit more complicated. To easily get to the items folder, open t
 
 ## Custom Textures
 
-To add custom textures, go to the config folder (can be accessed by clicking "Config Folder" in the maker selector screen) then navigate to the custom_blocks folder. This folder acts as a built-in resource pack. To get to where your texture is supposed to be, go to assets/[texture namespace]/textures/item. Place your custom texture there. The texture has to be in .png format and must be square, or else you will get the missing texture instead.
+To add custom textures, go to the config folder (can be accessed by clicking "Config Folder" in the maker selector screen) then navigate to the custom_blocks_resources folder. This folder acts as a built-in resource pack. To get to where your texture is supposed to be, go to assets/[texture namespace]/textures/item. Place your custom texture there. The texture has to be in .png format and must be square, or else you will get the missing texture instead.
