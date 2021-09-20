@@ -26,7 +26,7 @@ A list of all of the custom values for blocks/items
 There are some experimental fields that are not found in the Gui, but can be put into the block JSON file. This can be found in the blocks folder in your .minecraft folder, or accessed by clicking the "Open Folder" button in the block maker menu.
 
 * base (the type of block. allowed values: block, slab, stairs, fence, fence_gate, pane (like glass pane), wall, door, trapdoor. default: block. incompatible with rotation_type and will override it)
-* drops (an array of JSON objects containing an "id" field (contains the namespaced id of an item like "minecraft:stone", "wooden_hoe" or "custom_block_namespace:custom_block_id"), a "count" field the amount of an item in the stack (optional)). defaults: this block)
+* drops (an array of JSON objects containing an "id" field (contains the namespaced id of an item like "minecraft:stone", "wooden_hoe" or "custom_block_namespace:custom_block_id"), a "count" field the amount of an item in the stack (optional)). defaults: this block. [Example](https://pastebin.com/aif6vYCg))
 * render_type (how the block renders. allowed fields: solid, cutout (like glass), translucent (like ice). default: solid)
 * custom_model (an override to the block and item models, and the blockstate file. each of those are a JSON object that are the file. Use this as an example: this. incompatible with base and will override it)
 * shape (an array of JSON objects containing fields for min_x, min_y, min_z, max_x, max_y, max_z. default: 0, 0, 0, 16, 16, 16. Use this as an example: this. incompatible with base and will not work)
