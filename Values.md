@@ -32,6 +32,7 @@ There are some experimental fields that are not found in the Gui, but can be put
 * shape (an array of JSON objects containing fields for min_x, min_y, min_z, max_x, max_y, max_z. default: 0, 0, 0, 16, 16, 16. Use this as an example: this. incompatible with base and will not work)
 * randomly_ticks (sets if the block randomly ticks. allowed values: true/false, default: false) 
 * tick_rate (type: integer, sets the amount of ticks between each block tick. Ignored if randomly_ticks is true. default: 10)
+* events (type: JSON object, how to use: [here](https://github.com/U1timateJ7/CustomBlocks/wiki/Events))
 
 # Items
 
@@ -55,3 +56,4 @@ There are some experimental fields that are not found in the Gui, but can be put
 * harvest_level (the harvest level of the item. default: 2. only used if tool_type is "sword")
 * enchantability (the chance of getting good enchantments. default 9. only used if tool_type is not "none")
 * repair_ingredient (the item used for repairing the tool in an anvil. default: "none". allowed values: any identifier like "minecraft:apple". only used if tool_type is not "none")
+* events (type: JSON object, how to use: [here](https://github.com/U1timateJ7/CustomBlocks/wiki/Events))
