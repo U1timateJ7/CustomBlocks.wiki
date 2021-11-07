@@ -25,6 +25,21 @@ Events are experimental features so they are added differently then regular prop
   "id": "minecraft:chicken"
 }`
 
+* `if`: JSON object. If an action object has the word `if` in the name, it will be treated as an if statement. ex: `"if": {
+  "condition": {
+    "id": "check_game_rule",
+    "game_rule": "mobGriefing"
+  },
+  "if": {
+    "explode": {
+      "power": 5
+    }
+  },
+  "else": {
+    "command": "say BOOM BOOM BOOM WOW EXPLOSIONS EVERYWHERE!!!"
+  }
+}`
+
 ## List of Block Events
 * `on_use` When the block is right-clicked. Provides the `entity` dependency.
 * `on_added` When the block is added to the world.
