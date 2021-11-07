@@ -48,3 +48,4 @@ All provide the `entity` dependency.
 * `on_usage_tick` Whenever an entity ticks while using the item.
 * `on_mine_block` Whenever an entity mines a block with the item.
 * `on_hit` Whenever an entity is hit with the item.
+* `on_eaten` Whenever an entity eats the item. Only exists with food items.
