@@ -1,10 +1,8 @@
 # How to Add Events
-Events are experimental features so they are added differently then regular properties. In the root JSON object of a block or item, add a JSON object called `events`. Within this new object, add a new object and name it based on the event you want to use. There is a list of block and item events below. This object holds all of the actions you want to call in the event. To add actions, create a new property and name it based on the action and assign it the element type based on the list below.
+Events are experimental features so they are added differently then regular properties. In the root JSON object of a block or item, add a JSON object and name it based on the event you want to use. There is a list of block and item events below. This object holds all of the actions you want to call in the event. To add actions, create a new property and name it based on the action and assign it the element type based on the list below.
 
-ex: `"events": {
-  "on_usage_tick": {
-    "command": "say hi"
-  }
+ex: `"on_usage_tick": {
+  "command": "say hi"
 }`
 
 ## List of Actions
