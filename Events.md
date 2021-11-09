@@ -51,7 +51,7 @@ ex: `"on_usage_tick": {
 * `on_entity_collision` When an entity collides with the block. Provides the `entity` dependency.
 * `on_broken` When the block is broken.
 * `on_entity_landed` Whenever an entity lands on the block. Provides the `entity` dependency.
-* `on_broken_by_player` When the block is broken by a player. Provides the `entity` dependency.
+* `on_broken_by_player` When the block is broken by a player. Provides the `entity` dependency. Only in Fabric versions.
 * `on_exploded` When the block is destroyed by an explosion.
 * `on_entity_stepped` Whenever an entity steps on the block. Provides the `entity` dependency.
 
