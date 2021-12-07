@@ -33,6 +33,7 @@ There are some experimental fields that are not found in the Gui, but can be put
 * randomly_ticks (sets if the block randomly ticks. allowed values: true/false, default: false) 
 * tick_rate (type: integer, sets the amount of ticks between each block tick. Ignored if randomly_ticks is true. default: 10)
 * events (type: JSON object, how to use: [here](https://github.com/U1timateJ7/CustomBlocks/wiki/Events))
+* waterloggable (type: boolean, controls whether or not the block can be waterlogged. default: false)
 
 # Items
 
