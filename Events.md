@@ -43,6 +43,7 @@ ex: `"on_usage_tick": {
     "command": "say BOOM BOOM BOOM WOW EXPLOSIONS EVERYWHERE!!!"
   }
 }`
+* `emit_game_event`: string. Emits the game event with the given id. ex: `"emit_game_event": "minecraft:ring_bell"`
 
 ## List of Block Events
 * `on_use` When the block is right-clicked. Provides the `entity` dependency.
