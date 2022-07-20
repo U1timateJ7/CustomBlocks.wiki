@@ -1,6 +1,6 @@
 The purpose of this mod is to make it easier to make custom blocks. To aid that purpose, this exists.
 
-### [Blocks](https://github.com/U1timateJ7/CustomBlocks/wiki/Blocks)
+### [Adding New Elements](https://github.com/U1timateJ7/CustomBlocks/wiki/Adding-New-Elements)
 
 ### [Values](https://github.com/U1timateJ7/CustomBlocks/wiki/Values)
 
