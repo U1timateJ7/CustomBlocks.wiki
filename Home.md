@@ -4,6 +4,6 @@ The purpose of this mod is to make it easier to make custom blocks. To aid that 
 
 ### [Values](https://github.com/U1timateJ7/CustomBlocks/wiki/Values)
 
-### [Experimental Elements](https://github.com/U1timateJ7/CustomBlocks/wiki/Experimental-Elements)
+### [Experimental Elements (WIP)](https://github.com/U1timateJ7/CustomBlocks/wiki/Experimental-Elements-(WIP))
 
 ### [Events](https://github.com/U1timateJ7/CustomBlocks/wiki/Events)
