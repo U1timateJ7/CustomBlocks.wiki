@@ -42,4 +42,4 @@ Values:
 Textures:
 * `<minecraft directory>\config\custom_blocks\custom_block_resources\assets\<texture_namespace>\block\<texture>_still.png`: Fluid still texture
 * `<minecraft directory>\config\custom_blocks\custom_block_resources\assets\<texture_namespace>\block\<texture>_flow.png`: Fluid flowing texture
-* `<minecraft directory>\config\custom_blocks\custom_block_resources\assets\<texture_namespace>\item\<texture>_bucket.png`: Fluid bucket texture
+* `<minecraft directory>\config\custom_blocks\custom_block_resources\assets\<texture_namespace>\item\<bucket_texture>.png`: Fluid bucket texture
