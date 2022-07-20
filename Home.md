@@ -1,4 +1,4 @@
-The purpose of this mod is to make it easier to make custom blocks. To aid that purpose, this exists.
+The purpose of this mod is to make it easier to make simple mods easily without complex coding. To aid that purpose, this exists.
 
 ### [Adding New Elements](https://github.com/U1timateJ7/CustomBlocks/wiki/Adding-New-Elements)
 
